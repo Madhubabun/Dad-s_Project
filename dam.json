@@ -1,0 +1,34 @@
+{
+ "source": "ksndmc",
+ "dams": [
+  {
+   "id": "narayanpur",
+   "date": "2026-12-23",
+   "full_level_m": 492.25,
+   "level_m": 488.45,
+   "last_year_level_m": 491.35,
+   "full_storage_tmc": 33.31,
+   "storage_tmc": 18.79,
+   "last_year_storage_tmc": 29.4,
+   "percent": 56.0,
+   "inflow_cusecs": 47.0,
+   "outflow_cusecs": 416.0
+  },
+  {
+   "id": "almatti",
+   "date": "2026-12-23",
+   "full_level_m": 519.6,
+   "level_m": 513.02,
+   "last_year_level_m": 518.7,
+   "full_storage_tmc": 123.08,
+   "storage_tmc": 47.8,
+   "last_year_storage_tmc": 108.66,
+   "percent": 39.0,
+   "inflow_cusecs": 0.0,
+   "outflow_cusecs": 175.0
+  }
+ ],
+ "status": "stale",
+ "last_updated": "2026-12-24T23:23:57+05:30",
+ "last_error": "2026-12-26T17:02:50+05:30: RuntimeError: KSNDMC has no reservoir report for today or yesterday"
+}

@@ -1,0 +1,44 @@
+{
+ "now": {
+  "rain_chance": 0,
+  "rain_mm": 0,
+  "code": 3
+ },
+ "today": {
+  "rain_chance": 0,
+  "rain_mm": 0,
+  "wind_max_kmh": 15
+ },
+ "summary": {
+  "kind": "none",
+  "from_hour": null
+ },
+ "days": [
+  {
+   "date": "2026-12-27",
+   "rain_chance": 0,
+   "rain_mm": 0,
+   "code": 3
+  },
+  {
+   "date": "2026-12-28",
+   "rain_chance": 0,
+   "rain_mm": 0,
+   "code": 0
+  },
+  {
+   "date": "2026-12-29",
+   "rain_chance": 0,
+   "rain_mm": 0,
+   "code": 1
+  },
+  {
+   "date": "2026-12-30",
+   "rain_chance": 4,
+   "rain_mm": 0,
+   "code": 1
+  }
+ ],
+ "status": "ok",
+ "last_updated": "2026-12-26T15:28:51+05:30"
+}

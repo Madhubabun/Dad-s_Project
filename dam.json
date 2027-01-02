@@ -1,0 +1,34 @@
+{
+ "source": "ksndmc",
+ "dams": [
+  {
+   "id": "narayanpur",
+   "date": "2026-12-23",
+   "full_level_m": 492.25,
+   "level_m": 488.63,
+   "last_year_level_m": 491.49,
+   "full_storage_tmc": 33.31,
+   "storage_tmc": 19.36,
+   "last_year_storage_tmc": 30.0,
+   "percent": 58.0,
+   "inflow_cusecs": 319.0,
+   "outflow_cusecs": 319.0
+  },
+  {
+   "id": "almatti",
+   "date": "2026-12-23",
+   "full_level_m": 519.6,
+   "level_m": 513.58,
+   "last_year_level_m": 519.47,
+   "full_storage_tmc": 123.08,
+   "storage_tmc": 51.77,
+   "last_year_storage_tmc": 121.26,
+   "percent": 42.0,
+   "inflow_cusecs": 0.0,
+   "outflow_cusecs": 300.0
+  }
+ ],
+ "status": "stale",
+ "last_updated": "2026-12-28T19:31:43+05:30",
+ "last_error": "2027-01-02T23:00:33+05:30: ValueError: data date not found in report"
+}
